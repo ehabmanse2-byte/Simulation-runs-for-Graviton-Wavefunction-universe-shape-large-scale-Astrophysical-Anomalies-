@@ -2,6 +2,7 @@
 
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![ORCID](https://shields.io)](https://orcid.org)
+[![DOI](https://zenodo.org/badge/github/1482791427.svg)](https://doi.org/10.5281/zenodo.24803821)
 
 **Author:** Ehab Mohamed Abdel Gwad Manse (Independent Researcher, Cairo, Egypt)  
 **Email:** `ehabmanse2@gmail.com`
